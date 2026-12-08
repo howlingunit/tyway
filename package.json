@@ -19,12 +19,12 @@
   },
   "homepage": "https://github.com/howlingunit/tyway#readme",
   "dependencies": {
-    "express": "^4.17.2",
+    "express": "^5.3.0",
     "sqlite": "^5.1.1",
-    "sqlite3": "^5.0.8"
+    "sqlite3": "^6.0.1"
   },
   "devDependencies": {
-    "eslint": "^9.20.1"
-  }
-  
+    "eslint": "^10.16.0"
+  },
+  "packageManager": "pnpm@12.26.0"
 }
